@@ -1,1 +1,1 @@
-https://zanna-05.github.io/-/lab2/jornal.hrml
+https://zanna-05.github.io/-/2/jornal.hrml
