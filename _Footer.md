@@ -1,0 +1,1 @@
+https://zanna-05.github.io/-/lab2/jornal.hrml
